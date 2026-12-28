@@ -1,8 +1,12 @@
 # Home Clock
 
+Part of **Android Suite** — a collection of independent, focused Android applications.
+
 A draggable world clock for Android 8.0 and newer. Home Clock uses the phone’s time zone database and time format and works offline.
 
-[Download the signed APK](https://github.com/InukaWijerathna/Orbit-Clock-App/raw/main/downloads/HomeClock.apk)
+[Download the existing signed APK](https://github.com/InukaWijerathna/android_Home-Clock/raw/main/downloads/HomeClock.apk) · [Releases](https://github.com/InukaWijerathna/android_Home-Clock/releases)
+
+The source is prepared for v1.1.1. The updated signed APK is not yet published.
 
 1. Search for a country or city and select a time zone.
 2. Tap **Show clock**, allow Home Clock to display over other apps, and return to the app.
