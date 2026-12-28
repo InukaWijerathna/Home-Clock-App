@@ -1,11 +1,11 @@
-# Orbit Clock
+# Home Clock
 
-A draggable world clock for Android 8.0 and newer. Orbit uses the phone’s time zone database and time format and works offline.
+A draggable world clock for Android 8.0 and newer. Home Clock uses the phone’s time zone database and time format and works offline.
 
-[Download the signed APK](https://github.com/InukaWijerathna/Orbit-Clock-App/raw/main/downloads/OrbitClock.apk)
+[Download the signed APK](https://github.com/InukaWijerathna/Orbit-Clock-App/raw/main/downloads/HomeClock.apk)
 
 1. Search for a country or city and select a time zone.
-2. Tap **Show clock**, allow Orbit Clock to display over other apps, and return to the app.
+2. Tap **Show clock**, allow Home Clock to display over other apps, and return to the app.
 3. Drag the clock to move it. Tap it to change the time zone or stop the overlay.
 
 The foreground service keeps the clock running while you use other apps. Android may hide overlays on sensitive screens.

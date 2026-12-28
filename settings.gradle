@@ -11,5 +11,5 @@ dependencyResolutionManagement {
         mavenCentral()
     }
 }
-rootProject.name = 'OrbitClock'
+rootProject.name = 'HomeClock'
 include ':app'

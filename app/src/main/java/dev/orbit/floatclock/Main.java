@@ -53,7 +53,7 @@ public class Main extends Activity {
         });
     setContentView(page);
     TextView title = new TextView(this);
-    title.setText("O R B I T    /    WORLD CLOCK");
+    title.setText("Home Clock");
     title.setTextColor(mint);
     title.setTextSize(13);
     page.addView(title);
@@ -92,7 +92,7 @@ public class Main extends Activity {
             }
             pending = true;
             Toast.makeText(
-                    Main.this, "Allow Orbit Clock to display over other apps, then go back.", 1)
+                    Main.this, "Allow Home Clock to display over other apps, then go back.", 1)
                 .show();
             startActivity(
                 new Intent(
