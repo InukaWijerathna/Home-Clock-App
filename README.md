@@ -17,3 +17,9 @@ The foreground service keeps the clock running while you use other apps. Android
 Open the project root in Android Studio with Android SDK 35 and JDK 17. From a terminal, run `./gradlew assembleDebug` (Windows users can run `gradlew.bat assembleDebug`).
 
 The debug APK is written to `app/build/outputs/apk/debug/app-debug.apk`. It uses a different signing key from the downloadable APK. Uninstall the downloaded version before installing a local debug build.
+
+## Copyright and source availability
+
+Copyright © 2027 Inuka Wijerathna. All rights reserved to the original work.
+
+Source code is provided for reference. No open-source license is granted. Third-party components remain subject to their respective licenses.
